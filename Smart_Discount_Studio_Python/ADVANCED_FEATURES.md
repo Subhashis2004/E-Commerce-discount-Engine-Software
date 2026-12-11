@@ -1,0 +1,22 @@
+# Advanced Workspace Feature Checklist
+
+- [x] **Wishlist:** Heart products and organise saved items. Fields: product, sku, price, priority, notes.
+- [x] **Product Reviews:** Collect customer feedback and ratings. Fields: product, rating, customer, comment, status.
+- [x] **Support Tickets:** Track customer questions and resolutions. Fields: customer, email, category, priority, status, details.
+- [x] **Announcements:** Publish store notices and updates. Fields: audience, start_date, end_date, status, message.
+- [x] **Loyalty Rewards:** Manage points and reward balances. Fields: customer, points, reason, expiry, status.
+- [x] **Referral Program:** Track referral codes and rewards. Fields: referrer, friend, code, reward, status.
+- [x] **Gift Cards:** Record gift card values and balances. Fields: code, recipient, initial_value, balance, expiry, status.
+- [x] **Product Bundles:** Create product combinations and bundle pricing. Fields: products, regular_price, bundle_price, discount, status.
+- [x] **Price Alerts:** Monitor target prices for products. Fields: product, target_price, current_price, email, status.
+- [x] **Back-in-Stock Alerts:** Manage customer restock notifications. Fields: product, sku, customer_email, requested_at, status.
+- [x] **Customer Segments:** Group customers for targeted offers. Fields: segment, criteria, customer_count, description, status.
+- [x] **Marketing Campaigns:** Plan promotional campaigns. Fields: campaign, channel, budget, start_date, end_date, status.
+- [x] **Shipping Zones:** Configure delivery regions and charges. Fields: zone, postal_codes, fee, free_threshold, estimated_days, status.
+- [x] **Tax Rules:** Maintain tax rates and product categories. Fields: rule, region, category, rate, effective_from, status.
+- [x] **Returns & Refunds:** Track returns and refund decisions. Fields: order_id, customer, reason, amount, decision, status.
+- [x] **Invoices:** Maintain invoice references and payment status. Fields: invoice_no, customer, amount, due_date, payment_status, notes.
+- [x] **Supplier Directory:** Store supplier contacts and terms. Fields: company, contact, email, phone, lead_days, notes.
+- [x] **Stock Alerts:** Track low-stock thresholds. Fields: product, sku, available, threshold, reorder_qty, status.
+- [x] **Activity Log:** Record important store operations. Fields: event, actor, entity, severity, details.
+- [x] **Store Tasks:** Assign and track operational work. Fields: task, assignee, due_date, priority, status, notes.
